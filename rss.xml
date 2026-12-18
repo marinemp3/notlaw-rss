@@ -9,21 +9,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>Python RSS Feed Generator</generator>
     <language>ja</language>
-    <lastBuildDate>Sat, 12 Dec 2026 08:49:06 +0900</lastBuildDate>
-    <item>
-      <title>フィリピンにおける外資規制の最新動向/第13次ネガティブリストの施行</title>
-      <link>https://www.nagashima.com/publications/publication20260709-1/</link>
-      <description>NO&amp;T Asia Legal Update ～アジア最新法律情報～ No.285（2026年7月） | カテゴリー: コーポレート, 一般企業法務, M&amp;A, M&amp;A/企業再編, 海外業務, アジア・オセアニア, フィリピン</description>
-      <guid isPermaLink="true">https://www.nagashima.com/publications/publication20260709-1/</guid>
-      <category>コーポレート</category>
-      <category>一般企業法務</category>
-      <category>M&amp;A</category>
-      <category>M&amp;A/企業再編</category>
-      <category>海外業務</category>
-      <category>アジア・オセアニア</category>
-      <category>フィリピン</category>
-      <pubDate>Wed, 01 Jul 2026 00:00:00 +0900</pubDate>
-    </item>
+    <lastBuildDate>Fri, 18 Dec 2026 22:10:13 +0900</lastBuildDate>
     <item>
       <title>国境を越える争点効を適用したインド最高裁判例</title>
       <link>https://www.nagashima.com/publications/publication20260716-1/</link>
@@ -195,6 +181,17 @@
       <category>海外業務</category>
       <category>アジア・オセアニア</category>
       <category>インドネシア</category>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>タイにおける破産法の改正―更生手続の拡充と個人向け再生手続の新設―</title>
+      <link>https://www.nagashima.com/publications/publication20261216-1/</link>
+      <description>NO&amp;T Asia Legal Update ～アジア最新法律情報～ No.300/NO&amp;T Restructuring Legal Update ～事業再生・倒産法ニュースレター～ No.34（2026年12月） | カテゴリー: 事業再生・倒産, 海外業務, アジア・オセアニア, タイ</description>
+      <guid isPermaLink="true">https://www.nagashima.com/publications/publication20261216-1/</guid>
+      <category>事業再生・倒産</category>
+      <category>海外業務</category>
+      <category>アジア・オセアニア</category>
+      <category>タイ</category>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
